@@ -1,0 +1,6 @@
+@LearnECS_HostAddress = http://localhost:5142
+
+GET {{LearnECS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
